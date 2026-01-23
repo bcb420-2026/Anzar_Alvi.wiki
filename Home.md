@@ -10,5 +10,5 @@ This page will be updated as the semester progresses.
 
 # Journal Entries
 
-[Docker Homework](https://github.com/bcb420-2026/Anzar_Alvi/wiki/Docker-Homework)
-[Notes on Docker](https://github.com/bcb420-2026/Anzar_Alvi/wiki/Notes-on-Docker)
+- [Docker Homework](https://github.com/bcb420-2026/Anzar_Alvi/wiki/Docker-Homework)
+- [Notes on Docker](https://github.com/bcb420-2026/Anzar_Alvi/wiki/Notes-on-Docker)
