@@ -12,3 +12,4 @@ This page will be updated as the semester progresses.
 
 - [Docker Homework](https://github.com/bcb420-2026/Anzar_Alvi/wiki/Docker-Homework)
 - [Notes on Docker](https://github.com/bcb420-2026/Anzar_Alvi/wiki/Notes-on-Docker)
+- [GEO Exploration](https://github.com/bcb420-2026/Anzar_Alvi/wiki/GEO-Exploration)
