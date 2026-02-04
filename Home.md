@@ -4,7 +4,7 @@ Welcome to the Anzar_Alvi wiki!
 
 This wiki is my safe space to put all my journal entries as I progress throughout BCB420!
 
-This particular page is to have all the links to different journal entries in one place.
+This particular page is to have all the links to different journal entries in one place (including assignment entries).
 
 This page will be updated as the semester progresses.
 
