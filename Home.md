@@ -17,6 +17,7 @@ This page will be updated as the semester progresses.
 - [Identifier Mapping Exercise](https://github.com/bcb420-2026/Anzar_Alvi/wiki/Identifier-Mapping-Exercise)
 - [Data Normalization Exercise](https://github.com/bcb420-2026/Anzar_Alvi/wiki/Data-Normalization-Exercise)
 - [Differential Expression Exercise](https://github.com/bcb420-2026/Anzar_Alvi/wiki/Differential-Expression-Exercise)
+- [Annotation Sources Exercise](https://github.com/bcb420-2026/Anzar_Alvi/wiki/Annotation-Sources-Exercise)
 
 # Assignments
 - [A1](https://github.com/bcb420-2026/Anzar_Alvi/wiki/A1)
