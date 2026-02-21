@@ -19,9 +19,15 @@ I have linked 3 citations below. They are just a few examples of publications re
 [Liberzon et al. (2015)](https://www.sciencedirect.com/science/article/pii/S2405471215002185): This paper introduced Hallmark gene sets (high quality biological signatures very widely used in enrichment analysis).
 
 ### 3. Is this annotation set updated regularly or is it a static source?
+MSigDB is not a static source. It is updated somewhat regularly with new releases (including additional gene sets, updated annotations, and revised mappings to external databases).
 
 ### 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+The data from MSigDB can be both accessed and downloaded using the main GSEA MSigDB website [here](https://www.gsea-msigdb.org/gsea/msigdb). The data can be downloaded under the "Downloads" tab.
 
 ### 5. How is the data formatted and released? Does it exist in some sort of standard file format?
+MSigDB gene sets are usually in Gene Matrix Transposed (GMT) format. This is a pretty standard format that enrichment analysis tools use. Each row in the data corresponds to one gene set. The columns include the gene set name, a short description of the gene set, and a list of genes belonging to that set. 
+
+Additionally, MSigDB data can be also be available in formats such as .json, .xml. and .tsv (depending on the user's download option and the release of the data).
 
 ### 6. What identifiers are associated with these annotations?
+Primarily, HGNC gene symbols and Entrez Gene identifiers are used to represent human genes in MSigDB. Sometimes, there may be mappings to other common identifiers like Ensembl and UniProt.
