@@ -124,6 +124,8 @@ map <- getBM(
 expr_mapped <- x2 %>% left_join(map, by = "ensembl_gene_id")
 expr_mapped %>% dplyr::select(ensembl_gene_id, hgnc_symbol, dplyr::everything()) %>% head()
 ```
+The difference is that on the GEO series page for GSE122380, the “processed data” includes two supplementary files: an Excel table and the raw counts matrix (GSE122380_Supplementary_Data_Table_S1.xlsx and GSE122380_raw_counts.txt.gz). For GSE119732, there’s just one supplementary counts table (GSE119732_count_table_RNA_seq.txt.gz).
+
 **6.3 Exercise 3**
 ```
 process_geo_counts <- function(gse) {
