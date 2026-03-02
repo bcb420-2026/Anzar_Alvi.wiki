@@ -1,2 +1,2 @@
 # February 3rd, 2026
-### TODO
+I went through the bookdown here and it was very useful for A1. I don't have much to input here for this journal entry. My [A1](https://bcb420-2026.github.io/Anzar_Alvi/A1_AnzarAlvi.html) DGE analysis was inspired by the steps outlined.
