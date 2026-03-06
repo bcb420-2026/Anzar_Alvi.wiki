@@ -19,6 +19,8 @@ This page will be updated as the semester progresses.
 - [Differential Expression Exercise](https://github.com/bcb420-2026/Anzar_Alvi/wiki/Differential-Expression-Exercise)
 - [Annotation Sources Exercise](https://github.com/bcb420-2026/Anzar_Alvi/wiki/Annotation-Sources-Exercise)
 - [G:Profiler Exercise](https://github.com/bcb420-2026/Anzar_Alvi/wiki/G:Profiler-Exercise)
+- [GSEA Exercise](https://github.com/bcb420-2026/Anzar_Alvi/wiki/GSEA-Exercise)
+
 
 # Assignments
 - [A1](https://github.com/bcb420-2026/Anzar_Alvi/wiki/A1)
