@@ -5,16 +5,36 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 - genesets from the [baderlab geneset](http://download.baderlab.org/EM_Genesets/) collection from September 1st, 2025, containing GO biological process, no IEA and pathways
 - max geneset size of 200
 - min geneset size of 15
-- gene set permutation
+- gene set permutation (1000 permuations)
+- "no collapse" option was selected
+
+I will use the GSEA software (version 4.4.0).
 
 The questions below are what need to be answered!
 
-### Explain the reasons for using each of the above parameters.
+#### Explain the reasons for using each of the above parameters.
+- Ranked gene list (mesenchymal vs. immunoreactive .rnk)
+     - We are able to rank genes by their association with the 2 ovarian cancer subtypes
+     - Positive scores are mesenchymal, negative scores are immunoreactive
+     - GSEA uses this ranking to determine if genes from certain pathways are near the top or bottom of the list (indicates enrichment in one subtype)
+- BaderLab gene sets (GO:BP, no IEA, pathways)
+     - Provides curated collection of biological pathways and GO biological processes
+     - The no IEA filter removes automatically inferred annotations (this keeps higher confidence annotations supported by experimental evidence)
+     - Using an updated Sep 2025 version ensures current pathway information
+- Max gene set size = 200
+     - Prevents very large and non-specific pathways from dominating the analysis 
+     - So we can focus on more specific biological processes!)
+- Min gene set size = 15
+     - Very small gene sets can produce unstable or unreliable enrichment results, so we should have a lower bound
+- Gene set permutation (1000 permutations)
+     - Permutation testing generates a null distribution to calculate statistical significance of enrichment scores
+     - Using 1000 permutations provides a reliable estimate of significance
+- No collapse option
+     - This prevents GSEA from converting gene identifiers using a chip annotation file
+     - Appropriate as the ranked list already contains gene symbols which match the gene set database
+
 
 #### What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
-
-### TODO
-The baderlab genesets website isn't loading for some reason, so I'll come back and finish this exercise later.
 
 
 
