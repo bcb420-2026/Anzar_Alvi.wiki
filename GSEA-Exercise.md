@@ -36,7 +36,6 @@ The questions below are what need to be answered!
 
 #### What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
 
+For the Mesenchymal sub type, the top gene set returned is "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDBHALLMARK%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION". p-value=0.0, ES=0.86283517, NES=2.5662475, FDR=0.0, leading edge (tags=56%, list=7%, signal=59%) has 0.56*152=85 genes, and top gene is IGDCC3 (score=36.32958).
 
-
-
-
+For the Immunoreactive subtype, the top gene set returned is "HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDBHALLMARK%HALLMARK_INTERFERON_ALPHA_RESPONSE". p-value=0.0, ES=-0.8528943, NES=-2.8623836, FDR=0.0, leading edge (tags=72%, list=8%, signal=78%) has 0.72*82=59 genes, and top gene is PSMB9 (score=-18.359058).
