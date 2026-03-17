@@ -25,3 +25,4 @@ This page will be updated as the semester progresses.
 # Assignments
 - [A1](https://github.com/bcb420-2026/Anzar_Alvi/wiki/A1)
 - [A2](https://github.com/bcb420-2026/Anzar_Alvi/wiki/A2)
+- [A3](https://github.com/bcb420-2026/Anzar_Alvi/wiki/A3)
